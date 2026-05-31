@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# Native build artifacts
+android/app/build/
+ios/build/
+*.ipa
+*.apk
+*.aab
+
+# EAS
+*.tar.gz
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Testing
+coverage/
+
+# Playwright
+.playwright-mcp/
+app-initial.png
+
+# Expo web
+web-build/
+
+# TypeScript
+*.tsbuildinfo

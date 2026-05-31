@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Interval Trainer",
+    "slug": "interval-trainer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0A0B2A",
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "UIBackgroundModes": ["audio"]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0A0B2A"
+      }
+    },
+    "plugins": [
+      "expo-notifications",
+      "expo-av"
+    ]
+  }
+}
